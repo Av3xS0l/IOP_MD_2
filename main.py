@@ -76,7 +76,6 @@ for i in range(3):
 # eksponenciālā nogludināšna
 def eksp_n(rinda: np.ndarray, a):
     out = np.zeros((3,rinda.size+1))
-    print(out.shape[1], rinda.size)
     out[0, 0] = gadi[0]
     out[1, 0] = rinda[0]
     for i in np.arange(1, out.shape[1]-1):
